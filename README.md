@@ -7,7 +7,7 @@ Flip cards, match pairs, track your score, and complete the game with the fewest
 
 ## 🚀 Live Demo
 
-[Live Demo]([https://memory-card-game.com](https://memory-card-game-teal-nine.vercel.app/)
+[Memory Game](https://memory-card-game-phi-inky.vercel.app/)
 
 ---
 
